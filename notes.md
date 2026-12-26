@@ -1,4 +1,4 @@
-# Leaky Integrate-and-Fire Neuron: Day 1 Notes
+# Leaky Integrate-and-Fire Neuron Notes
 
 ## Theory
 

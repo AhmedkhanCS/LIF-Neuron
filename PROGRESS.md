@@ -2,15 +2,15 @@
 
 ## Status
 
-Day 1 completed. Day 2 is the next step.
+The project setup and model notes are complete. The leak and charging simulation is next.
 
 ## Day log
 
-| Day | Status | Work |
-| --- | --- | --- |
-| 1 | Complete | Added LIF theory and three Euler steps, default parameters, ignore rules, and NumPy/Matplotlib dependencies |
-| 2 | Not started | Leak and 1 nA charging simulation |
-| 3 | Not started | 2 nA spiking, reset, and refractory simulation |
-| 4 | Not started | Current sweep, step pulse, seeded noise, firing-rate plot |
-| 5 | Not started | Analytical firing-rate comparison |
-| 6 | Not started | Cleanup, final plots, README |
+| Status | Work |
+| --- | --- |
+| Complete | Theory notes with three Euler steps, default parameters, ignore rules, and NumPy/Matplotlib dependencies |
+| Next | Leak and 1 nA charging simulation |
+| Planned | 2 nA spiking, reset, and refractory simulation |
+| Planned | Current sweep, step pulse, seeded noise, and firing-rate plot |
+| Planned | Analytical firing-rate comparison |
+| Planned | Cleanup, final plots, and README |
