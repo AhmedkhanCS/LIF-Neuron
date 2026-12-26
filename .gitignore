@@ -222,10 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Local editor and assistant state
-.codex/
-.claude/
-.cursor/
-.continue/
-.windsurf/
-.aider*
+# Local project handoff files
+/AGENTS.md
+/agent.md
